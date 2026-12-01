@@ -87,6 +87,6 @@ export const experience = [
 ];
 
 export const education = [
-  { degree: "Master of Computer Applications (MCA)", institute: "IBMRD, SPPU University", period: "2022 – 2024" },
-  { degree: "B.Sc. Computer Science", institute: "Pemraj Sarda College, SPPU University", period: "2019 – 2022", result: "First Class Distinction" },
+  { degree: "Master of Computer Applications (MCA)", institute: "IBMRD, SPPU University", period: "2022 – 2024", result: "First Class with Distinction" },
+  { degree: "B.Sc. Computer Science", institute: "Pemraj Sarda College, SPPU University", period: "2019 – 2022", result: "First Class with Distinction" },
 ];

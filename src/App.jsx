@@ -112,8 +112,8 @@ function App() {
         )}
       </header>
 
-      <main className="relative z-10">
-        <section id="home" className="section-wrap flex min-h-[calc(100vh-76px)] items-center py-20">
+      <main className="relative z-8">
+        <section id="home" className="section-wrap flex min-h-[calc(100vh-76px)] items-center py-8">
           <div className="grid w-full items-center gap-14 lg:grid-cols-[1.25fr_.75fr]">
             <div className="animate-rise">
               <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-mint/20 bg-mint/[.06] px-4 py-2 text-xs font-semibold tracking-wide text-mint">
@@ -126,6 +126,8 @@ function App() {
               </h1>
               <h2 className="mt-7 font-display text-xl font-semibold text-slate-200 sm:text-2xl">
                 Software Engineer
+                <span className="mt-2 block text-sm font-medium text-slate-400">
+                  3 Years of Experience                 </span>
               </h2>
               <p className="mt-5 max-w-xl text-base leading-8 text-slate-400">
                 I build modern web applications and enterprise ERP solutions, turning complex business workflows into clear, reliable digital experiences.
@@ -143,7 +145,6 @@ function App() {
               </div>
               <div className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-slate-500">
                 <span className="inline-flex items-center gap-2"><MapPin size={15} /> {profile.location}</span>
-                <span className="inline-flex items-center gap-2"><BriefcaseBusiness size={15} /> 2.6+ Years of Professional Software Engineering Experience</span>
               </div>
             </div>
 
@@ -160,7 +161,7 @@ function App() {
               </div>
             </div>
           </div>
-          <a href="#about" className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 items-center gap-1 text-xs uppercase tracking-[.2em] text-slate-600 transition hover:text-slate-300 lg:flex">Scroll to explore <ArrowDown size={14} /></a>
+          <a href="#about" className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 items-center gap-1 text-xs uppercase tracking-[.2em] text-slate-600 transition hover:text-slate-300 lg:flex">Scroll to explore <ArrowDown size={14} /></a>
         </section>
 
         <section id="about" className="section-wrap section-space">
