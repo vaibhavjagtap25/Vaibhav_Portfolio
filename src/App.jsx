@@ -245,7 +245,9 @@ function App() {
                     <span className="absolute -left-[34px] top-1.5 h-3 w-3 rounded-full border-2 border-accent bg-ink" />
                     <p className="text-xs font-semibold uppercase tracking-widest text-accent">{item.period}</p>
                     <h4 className="mt-2 font-display text-lg font-bold text-white">{item.role}</h4>
-                    <p className="mt-1 text-sm text-slate-400">{item.company} <span className="text-slate-600">· {item.location}</span></p>
+                    <p className="mt-1 text-sm text-slate-400">{item.company} 
+                      {/* <span className="text-slate-600">· {item.location}</span> */}
+                      </p>
                     <p className="mt-3 max-w-xl text-sm leading-7 text-slate-500">{item.summary}</p>
                   </div>
                 ))}
