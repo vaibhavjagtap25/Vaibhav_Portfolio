@@ -208,7 +208,7 @@ function App() {
                   <div>
                     <div className="mb-4 flex items-center gap-3">
                       <span className="font-mono text-xs text-slate-600">0{index + 1}</span>
-                      <span className="h-px w-8 bg-line" />
+                      {/* <span className="h-px w-8 bg-line" /> */}
                       <span className="text-xs font-semibold uppercase tracking-widest text-slate-500">{project.period}</span>
                     </div>
                     <h3 className="font-display text-3xl font-bold text-white">{project.name}</h3>
